@@ -6,6 +6,7 @@ Currently working on: inference engineering, technical alignment
 
 How to reach me: 
 @0xJarrett on Twitter
+
 jarrettvickers.com
 
 <!---
